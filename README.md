@@ -1,9 +1,8 @@
 # Midnight Cafe — Luxury Vanilla Coffee Room Scent Recipe
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557)
-[![competition](https://img.shields.io/badge/competition-u--kiencx--luxury--vanilla--coffee--room--scent--recipe--b1050557-green)](https://make.fun/c/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557)
-[![prize](https://img.shields.io/badge/prize-%242%20USDC-gold)](https://make.fun/c/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557)
-[![entry](https://img.shields.io/badge/entry-free-brightgreen)](https://make.fun/c/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557)
+[![make.fun · u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557.svg)](https://make.fun/bounty/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557)
+[![rank](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/danielhutapea36/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557-entry/rank.svg)](https://make.fun/bounty/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557)
+[![reward](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/danielhutapea36/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557-entry/reward.svg)](https://make.fun/bounty/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557)
 
 Entry for the make.fun competition **"Luxury Vanilla Coffee Room Scent Recipe"**
 (`u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557`, $2 USDC, free entry).
